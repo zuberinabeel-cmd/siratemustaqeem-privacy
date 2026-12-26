@@ -40,7 +40,7 @@
 <ul>
 <li><b>Weather:</b> if you turn on weather triggers, the phone asks Apple WeatherKit for the weather at your prayer-times place, rounded to about 1 km, and asks Apple which country that place is in. First it gets a short-lived access token from our server; that request contains no location. Apple handles weather requests under its own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</li>
 <li><b>Map search:</b> when you choose a place on the map, what you type in the search box and the map area are sent to Apple Maps to find places.</li>
-<li><b>Ask the Sunnah:</b> only if you allow it (the app asks before your first question), what you type is sent to our server and from there to Claude, an AI model made by Anthropic, to choose an answer from the app's reviewed library. With the question, the app sends your language and a random app ID made on your phone (not your name, phone number or Apple ID).
+<li><b>Ask the Sunnah:</b> only if you allow it (the app asks before your first question), what you type is sent to our server and from there to Claude, an AI model made by Anthropic, to choose an answer from the app's library. With the question, the app sends your language and a random app ID made on your phone (not your name, phone number or Apple ID).
   <ul>
   <li>Our server does not store your question and does not write it in any log.</li>
   <li>To keep the limit of 30 questions a day, our server keeps only a daily count under a scrambled form of the app ID and of your network address. It is deleted after 2 days.</li>
@@ -80,7 +80,7 @@
 <ul>
 <li><b>الطقس:</b> إذا شغّلت محفزات الطقس، يطلب الهاتف من Apple WeatherKit الطقس في مكان أوقات صلاتك، مقرّبًا إلى نحو كيلومتر واحد، ويسأل Apple عن البلد الذي يقع فيه هذا المكان. ويحصل أولًا على رمز دخول قصير الأجل من خادمنا، ولا يحتوي هذا الطلب على أي موقع. وتتعامل Apple مع طلبات الطقس وفق <a href="https://www.apple.com/legal/privacy/">سياسة الخصوصية</a> الخاصة بها.</li>
 <li><b>البحث في الخريطة:</b> عند اختيار مكان على الخريطة، يُرسل ما تكتبه في مربع البحث ومنطقة الخريطة إلى Apple Maps للعثور على الأماكن.</li>
-<li><b>اسأل السنة:</b> إذا سمحت بذلك فقط (يسألك التطبيق قبل سؤالك الأول)، يُرسل ما تكتبه إلى خادمنا، ومنه إلى Claude، وهو نموذج ذكاء اصطناعي من شركة Anthropic، لاختيار جواب من مكتبة التطبيق المراجَعة. ومع السؤال يرسل التطبيق لغتك ومعرّفًا عشوائيًا للتطبيق يُنشأ على هاتفك (وليس اسمك ولا رقم هاتفك ولا معرّف Apple الخاص بك).
+<li><b>اسأل السنة:</b> إذا سمحت بذلك فقط (يسألك التطبيق قبل سؤالك الأول)، يُرسل ما تكتبه إلى خادمنا، ومنه إلى Claude، وهو نموذج ذكاء اصطناعي من شركة Anthropic، لاختيار جواب من مكتبة التطبيق. ومع السؤال يرسل التطبيق لغتك ومعرّفًا عشوائيًا للتطبيق يُنشأ على هاتفك (وليس اسمك ولا رقم هاتفك ولا معرّف Apple الخاص بك).
   <ul>
   <li>لا يحفظ خادمنا سؤالك ولا يكتبه في أي سجل.</li>
   <li>لتطبيق حدّ 30 سؤالًا في اليوم، لا يحفظ خادمنا إلا عددًا يوميًا تحت صيغة مشفّرة من معرّف التطبيق ومن عنوان شبكتك، ويُحذف بعد يومين.</li>
@@ -120,7 +120,7 @@
 <ul>
 <li><b>موسم:</b> اگر آپ موسم کے ٹرگر آن کریں تو فون Apple WeatherKit سے آپ کے نماز کے اوقات والی جگہ کا موسم پوچھتا ہے، تقریباً 1 کلومیٹر تک گول کر کے، اور Apple سے پوچھتا ہے کہ یہ جگہ کس ملک میں ہے۔ اس سے پہلے وہ ہمارے سرور سے تھوڑی دیر کا رسائی ٹوکن لیتا ہے؛ اس درخواست میں کوئی مقام نہیں ہوتا۔ Apple موسم کی درخواستوں کو اپنی <a href="https://www.apple.com/legal/privacy/">رازداری کی پالیسی</a> کے مطابق سنبھالتا ہے۔</li>
 <li><b>نقشے میں تلاش:</b> جب آپ نقشے پر جگہ چنتے ہیں تو تلاش کے خانے میں لکھا ہوا متن اور نقشے کا علاقہ جگہیں ڈھونڈنے کے لیے Apple Maps کو بھیجا جاتا ہے۔</li>
-<li><b>سنت کے بارے میں پوچھیں:</b> صرف اگر آپ اجازت دیں (ایپ آپ کے پہلے سوال سے پہلے پوچھتی ہے)، آپ جو لکھتے ہیں وہ ہمارے سرور کو، اور وہاں سے Claude کو بھیجا جاتا ہے، جو Anthropic کا بنایا ہوا اے آئی ماڈل ہے، تاکہ ایپ کی جانچی گئی لائبریری سے جواب چنا جائے۔ سوال کے ساتھ ایپ آپ کی زبان اور آپ کے فون پر بنی ایک بے ترتیب ایپ آئی ڈی بھیجتی ہے (آپ کا نام، فون نمبر یا Apple ID نہیں)۔
+<li><b>سنت کے بارے میں پوچھیں:</b> صرف اگر آپ اجازت دیں (ایپ آپ کے پہلے سوال سے پہلے پوچھتی ہے)، آپ جو لکھتے ہیں وہ ہمارے سرور کو، اور وہاں سے Claude کو بھیجا جاتا ہے، جو Anthropic کا بنایا ہوا اے آئی ماڈل ہے، تاکہ ایپ کی لائبریری سے جواب چنا جائے۔ سوال کے ساتھ ایپ آپ کی زبان اور آپ کے فون پر بنی ایک بے ترتیب ایپ آئی ڈی بھیجتی ہے (آپ کا نام، فون نمبر یا Apple ID نہیں)۔
   <ul>
   <li>ہمارا سرور آپ کا سوال محفوظ نہیں کرتا اور اسے کسی لاگ میں نہیں لکھتا۔</li>
   <li>روزانہ 30 سوالوں کی حد کے لیے ہمارا سرور ایپ آئی ڈی اور آپ کے نیٹ ورک ایڈریس کی ایک بدلی ہوئی شکل کے تحت صرف روزانہ گنتی رکھتا ہے، جو 2 دن بعد حذف ہو جاتی ہے۔</li>
